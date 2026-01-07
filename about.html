@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اونلاين استور</title>
+
+
+    <!-- link css -->
+    <link rel="shortcut icon" href="img/logo-w.png" type="image/x-icon" />
+    <link rel="stylesheet" href="stylecss/Online.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="stylecss/Responsive.css">
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+</head>
+
+<body>
+    <header>
+        <div class="container top-nav">
+            <a href="index.html" class="logo"><img src="img/logo-e.png" alt=""></a>
+            <form action="" class="search">
+                <input type="search" placeholder="Search for products...">
+                <button type="submit">بحث عن المنتج</button>
+            </form>
+            <div class="cart_header">
+                <div onclick="open_cart()" class="icon_cart">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="count_item">0</span>
+                </div>
+                <div class="tottal_price">
+                    <p> سلة التسوق الخاصة بيك:</p>
+                    <p class="price_cart_Head">دينار0</p>
+                </div>
+            </div>
+        </div>
+        <nav>
+            <div class="links container">
+
+                <i onclick="open_menu()" class="fa-solid fa-bars btn_open_menu"></i>
+
+                <ul id="menu">
+                    <span onclick=" close_menu()" class="bg-overlay"></span>
+                    <i onclick=" close_menu()" class="fa-regular fa-circle-xmark btn_close_menu"></i>
+                    <img class="logo_menu" src="img/logo-e.png" alt="">
+                    <li class="active"><a href="index.html">الصفحة الرئيسية</a></li>
+                    <li><a href="all_produts.html">جميع المنتجات</a></li>
+                    <li><a href="about.html">معلومات عنا</a></li>
+                    <li><a href="contact.html"> اتصال بينا</a></li>
+                </ul>
+                <div class="loging_signup">
+                    <a href="login.html"> تسجيل الدخول<i class="fa-solid fa-right-to-bracket"></i></a>
+                    <a href="signup_page.html">اشتراك<i class="fa-solid fa-user-plus"></i></a>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <section class="about_us">
+        <div class="container">
+            <div class="intro">
+                <h1>معلومات عنا</h1>
+                <p>مرحبًا بكم في <strong>اونلاين استور</strong>، وجهتكم المفضلة للتسوق الإلكتروني.
+                    نسعى لتقديم أفضل المنتجات بأعلى جودة وأفضل الأسعار، مع خدمة توصيل سريعة ودعم متواصل على مدار الساعة.</p>
+            </div>
+            <div class="mission_vision">
+                <div class="mission">
+                    <h2>مهمتنا</h2>
+                    <p>تمكين العملاء من التسوق بكل سهولةوراحة مع توفير تجربة مميزة تركز علي الجودة والثقة</p>
+                </div>
+            </div>
+            <div class="vision">
+                <h2>رؤيتنا</h2>
+                <p>أن نكون المتجر الإلكتروني الأول الموثوق في منطقتنا من حيث جودة المنتجات وخدمة العملاء.</p>
+            </div>
+            <div class="values">
+                <h2>قيمنا</h2>
+                <ul>
+                    <li>الجودة أولاً</li>
+                    <li>الثقة والمصداقية</li>
+                    <li>خدمة عملاء مميزة</li>
+                    <li>تسليم سريع وآمن</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="big_row">
+                <img src="img/logo-w.png" alt="">
+                <div class="hotline">
+                    <i class="fa-solid fa-headset"></i>
+                    <div class="text">
+                        <h5>نحن في خدمتك دائما علي مدار الساعة 24/24:</h5>
+                        <h6>(+218) 123 456 7890</h6>
+
+                    </div>
+                </div>
+
+                <p>وجهتك المفضلة للتسوق الالكتروني. نوفر لك أفضل المنتجات بأفضل الأسعار مع خدمة توصيل سريعة ودعم متواصل
+                    علي مدار الساعة - مرحبا بيك في اونلاين استور</p>
+            </div>
+            <div class="row">
+                <h4>الأسئلة الشائعة وخدمة العملاء</h4>
+
+
+                <div class="links">
+                    <a href="#">الأسئلة الشائعة</a>
+                    <a href="#">متابعة الطلب</a>
+                    <a href="#">اتصل بنا</a>
+                    <a href="#">الأحداث</a>
+                    <a href="#">مركز المساعدة</a>
+                </div>
+            </div>
+
+
+
+
+            <div class="row">
+                <h4>الشحن والتسليم</h4>
+
+
+                <div class="links">
+                    <a href="#">معلومات التسليم</a>
+                    <a href="#">الخصومات</a>
+                    <a href="#">الدفع والشحن</a>
+                    <a href="#">تقديري</a>
+                    <a href="#">دليل الشحن</a>
+                </div>
+            </div>
+
+
+
+            <div class="row">
+                <h4>معلومات</h4>
+
+
+                <div class="links">
+                    <a href="#">شائع</a>
+                    <a href="#">خدمتنا</a>
+                    <a href="#">حسابك</a>
+                    <a href="#">سياسة الخصوصية</a>
+                    <a href="#">الشروط والأحكام</a>
+                </div>
+            </div>
+
+
+        </div>
+
+        <div class="bottom_footer">
+            <div class="container">
+                <p>حقوق الطبع والنشر &copy; <span>اونلاين استور. </span>جميع الحقوق محفوظة</p>
+                <div class="payment_img">
+                    <img src="img/payment-1.png" alt="">
+                    <img src="img/payment-2.png" alt="">
+                    <img src="img/payment-3.png" alt="">
+                    <img src="img/payment-4.png" alt="">
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/items_home.js"></script>
+</body>
+
+</html>
